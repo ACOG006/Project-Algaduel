@@ -1,5 +1,6 @@
 # Project-Algaduel
-# AlgoDuel - chess and checkers bot arena (Java desktop app)
+
+# AlgoDuel - chess and checkers 
 
 Bots with different strength play chess and Russian checkers against each other in a multithreaded
 tournament, or against you. Pure Java 21 + Swing window, no web server, no web page.
@@ -22,7 +23,7 @@ java -jar target/algoduel.jar    # start the window
 ## What the app does
 
 - **Languages**: buttons **ҚАЗ / РУС / ENG** (top right of the menu and of every game window). The whole app changes at once, without restart, and remembers your choice. All texts are in `src/main/resources/algoduel/messages_kk|ru|en.properties` (UTF-8).
-- **Home menu**: two cards - **Chess** and **Checkers** (both playable) - a **Bot Arena** tab (tournament of the four bot levels on several threads, for the game you choose) and a **Local multiplayer** tab (see below).
+- **Home menu**: two cards - **Chess** and **Checkers** (both playable) and a **Local multiplayer** tab (see below).
 - **Deep linking**: pressing a card builds a `DeepLink` and `GameLauncher` opens that game in its **own window**.
 - **Three modes** in every game window: *Bot vs Player*, *Player vs Player*, *Bot vs Bot*.
 - **Four bot levels**: Grandmaster, Master, Pro, Newbie (separate level for each side in Bot vs Bot).
